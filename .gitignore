@@ -1,0 +1,15 @@
+# dependencies
+node_modules
+
+# build output
+dist
+
+# local tool folders
+.cloud-attachments
+.freebuff
+
+# logs and local env
+*.log
+.env
+.env.*
+.DS_Store
